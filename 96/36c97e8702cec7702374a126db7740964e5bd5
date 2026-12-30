@@ -1,0 +1,16 @@
+foundations/micrograd/nn.py
+  h_4581467d0ac741 1-42
+foundations/micrograd/train.py
+  h_4581467d0ac741 1-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9636c97e8702cec7702374a126db7740964e5bd5",
+  "prompts": {},
+  "humans": {
+    "h_4581467d0ac741": {
+      "author": "smukhyala <smukhyala@gmail.com>"
+    }
+  }
+}
