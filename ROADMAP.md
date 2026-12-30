@@ -2,7 +2,7 @@
 
 ## Phase 1: Neural Network Foundations
 
-- [ ] Implement automatic differentiation.
+- [x] Implement automatic differentiation.
 - [ ] Implement backpropagation and gradient descent.
 - [ ] Build and train a basic neural network.
 
