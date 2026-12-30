@@ -1,0 +1,16 @@
+.gitignore
+  h_4581467d0ac741 1-6
+foundations/micrograd/engine.py
+  h_4581467d0ac741 1-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "08d9accccae2224ea7e87bbed7b1ba41ec65413e",
+  "prompts": {},
+  "humans": {
+    "h_4581467d0ac741": {
+      "author": "smukhyala <smukhyala@gmail.com>"
+    }
+  }
+}
